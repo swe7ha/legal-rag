@@ -1,0 +1,44 @@
+{
+  "2025-23853.pdf": {
+    "title": "H-1B Weighted Selection Final Rule",
+    "status": "in_force",
+    "published": "2025-12-29",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23853.pdf"
+  },
+  "2026-14439.pdf": {
+    "title": "Fixed Time Period of Admission (end of Duration of Status) Final Rule",
+    "status": "enjoined",
+    "published": "2026-07-17",
+    "url": "https://public-inspection.federalregister.gov/2026-14439.pdf"
+  },
+  "2026-20660.pdf": {
+    "title": "Optional Practical Training Fees Proposed Rule",
+    "status": "proposed",
+    "published": "2026-10-08",
+    "url": "https://public-inspection.federalregister.gov/2026-20660.pdf"
+  },
+  "i-129instr.pdf": {
+    "title": "Form I-129 Instructions (H-1B petition)",
+    "status": "guidance",
+    "published": null,
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf"
+  },
+  "i-765instr.pdf": {
+    "title": "Form I-765 Instructions (OPT work authorization)",
+    "status": "guidance",
+    "published": "2025-01-20",
+    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-765instr.pdf"
+  },
+  "SEVPPracticalTrainingOverview.pdf": {
+    "title": "ICE SEVP Practical Training Overview (OPT, STEM OPT, CPT)",
+    "status": "guidance",
+    "published": null,
+    "url": "https://www.ice.gov/doclib/sevis/pdf/SEVPPracticalTrainingOverview.pdf"
+  },
+  "Chapter 5 - Practical Training | USCIS.pdf": {
+    "title": "USCIS Policy Manual, Vol. 2, Part F, Ch. 5 - Practical Training",
+    "status": "guidance",
+    "published": null,
+    "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-5"
+  }
+}

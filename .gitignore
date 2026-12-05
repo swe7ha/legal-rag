@@ -1,0 +1,14 @@
+# Secrets: never commit
+.env
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Generated artifacts (rebuild with step2_chunk.py and step4_index.py)
+data/
+
+# macOS / editor
+.DS_Store
+.vscode/
